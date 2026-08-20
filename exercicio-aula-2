@@ -29,7 +29,7 @@ def dividir(a, b):
 def calculadora():
     """Interface da calculadora"""
     print("=" * 40)
-    print("         CALCULADORA SIMPLES")
+    print("         CALCULADORA SIMPLES.")
     print("=" * 40)
 
     while True:
